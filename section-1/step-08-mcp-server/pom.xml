@@ -49,7 +49,7 @@
             <groupId>io.quarkiverse.mcp</groupId>
             <artifactId>quarkus-mcp-server-sse</artifactId>
 <<<<<<< HEAD:step-08-mcp-server/pom.xml
-            <version>1.5.0</version>
+            <version>1.6.1</version>
 =======
             <version>1.5.3</version>
 >>>>>>> agentic_lab_init:section-1/step-08-mcp-server/pom.xml
